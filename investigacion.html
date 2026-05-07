@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Investigación - POLEKA KASUÉ</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#e9f2fd",
+                        "inverse-surface": "#28313a",
+                        "secondary-fixed": "#c6ebd9",
+                        "on-surface": "#141c24",
+                        "on-secondary-fixed-variant": "#2d4d40",
+                        "secondary-fixed-dim": "#abcebe",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d2dbe6",
+                        "surface-container-low": "#ecf4ff",
+                        "on-error": "#ffffff",
+                        "background": "#f7f9ff",
+                        "primary-fixed": "#cae6ff",
+                        "surface-variant": "#dae3ef",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#dbe4e5",
+                        "secondary": "#446557",
+                        "on-secondary-container": "#4a6b5d",
+                        "on-primary-fixed": "#001e2f",
+                        "on-primary-container": "#7995ac",
+                        "surface-container": "#e6effa",
+                        "surface-tint": "#466176",
+                        "on-tertiary-fixed": "#151d1e",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#aecae2",
+                        "on-surface-variant": "#42474c",
+                        "primary-fixed-dim": "#aecae2",
+                        "on-secondary-fixed": "#002116",
+                        "tertiary-fixed-dim": "#bfc8c9",
+                        "primary-container": "#0f2d40",
+                        "outline": "#73787d",
+                        "tertiary-container": "#232c2d",
+                        "secondary-container": "#c6ebd9",
+                        "surface-container-highest": "#dae3ef",
+                        "surface-bright": "#f7f9ff",
+                        "tertiary": "#0f1718",
+                        "primary": "#001827",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e0e9f4",
+                        "on-tertiary-container": "#8a9394",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#2e4a5e",
+                        "on-background": "#141c24",
+                        "on-tertiary-fixed-variant": "#404849",
+                        "surface": "#f7f9ff",
+                        "outline-variant": "#c3c7cd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin": "48px",
+                        "unit": "4px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Space Grotesk"],
+                        "technical-label": ["Space Grotesk"],
+                        "narrative-italic": ["Newsreader"],
+                        "narrative-body": ["Newsreader"],
+                        "data-display": ["Space Grotesk"],
+                        "h1": ["Space Grotesk"],
+                        "caption": ["Newsreader"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "technical-label": ["12px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "narrative-italic": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "narrative-body": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "data-display": ["24px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "h1": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "caption": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col antialiased pt-[72px]">
+<!-- TopNavBar -->
+<nav class="bg-surface/95 dark:bg-on-surface/95 backdrop-blur-md fixed top-0 left-0 right-0 border-b border-outline-variant dark:border-outline z-50 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin py-4 max-w-container-max mx-auto">
+<a href="index.html" class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity">
+                POLEKA KASUÉ
+            </a>
+<div class="hidden md:flex space-x-8 font-technical-label text-technical-label uppercase tracking-wider">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="historia.html">Historia</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="investigacion.html">Investigación</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="datos.html">Datos</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="publicaciones.html">Publicaciones</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="#">Aliados</a>
+</div>
+<div class="font-technical-label text-technical-label uppercase tracking-wider text-primary dark:text-primary-fixed-dim">
+                Universidad EIA
+            </div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="max-w-container-max mx-auto px-margin pt-[64px] pb-[64px] flex flex-col gap-[64px]">
+<!-- 1. Header: Breadcrumbs and Title -->
+<section class="flex flex-col gap-4">
+<nav class="flex items-center gap-2 font-technical-label text-technical-label text-on-surface-variant uppercase tracking-wider">
+<a class="hover:text-primary transition-colors" href="#">Inicio</a>
+<span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Líneas de Investigación</a>
+<span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary">Ecosistemas y Vegetación</span>
+</nav>
+<h1 class="font-h1 text-h1 text-primary max-w-4xl">Ecosistemas y Vegetación</h1>
+<div class="h-px w-24 bg-outline mt-2"></div>
+</section>
+<!-- 2. Dual Block -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left column: Resumen Ejecutivo -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<h2 class="font-h2 text-h2 text-on-surface">Resumen Ejecutivo</h2>
+<div class="font-narrative-body text-narrative-body text-on-surface flex flex-col gap-4 max-w-prose">
+<p>El estudio de los ecosistemas de alta montaña, particularmente el Páramo, representa una ventana crítica hacia la comprensión de la resiliencia climática y la biodiversidad endémica. Esta línea de investigación se centra en la caracterización de la diversidad florística y funcional del páramo, documentando las fluctuaciones estructurales de la cobertura vegetal.</p>
+<p>A través de metodologías de observación a largo plazo y la evaluación de vulnerabilidad mediante el Nature Serve Vulnerability Index, nuestro equipo científico cuantifica los riesgos asociados al cambio global. Estos datos son vitales para proyectar el impacto del calentamiento sobre especies clave y para diseñar estrategias de conservación efectivas en estos frágiles ecosistemas.</p>
+</div>
+</div>
+<!-- Right column: Ficha Técnica -->
+<aside class="lg:col-span-4 border border-outline bg-surface-container-lowest p-6 flex flex-col gap-6 rounded-sm">
+<div class="flex items-center justify-between border-b border-outline pb-4">
+<h3 class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Ficha Técnica</h3>
+<span class="material-symbols-outlined text-outline" data-icon="science">science</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-3 last:border-0">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase">Especie Clave</span>
+<div class="flex items-baseline gap-2">
+<span class="font-data-display text-data-display text-primary italic">Espeletia hartwegiana</span>
+<span class="font-technical-label text-technical-label text-on-surface-variant">(Frailejón)</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-3 last:border-0">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase">Parcelas de Monitoreo</span>
+<div class="flex items-baseline gap-2">
+<span class="font-data-display text-data-display text-secondary">80</span>
+<span class="font-technical-label text-technical-label text-on-surface-variant">Parcelas Permanentes</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-3 last:border-0">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase">Metodología Principal</span>
+<ul class="flex flex-col gap-2 mt-2">
+<li class="flex items-start gap-2 font-caption text-caption text-on-surface">
+<span class="block w-2 h-px bg-outline mt-2 shrink-0"></span>
+                                Nature Serve Vulnerability Index
+                            </li>
+<li class="flex items-start gap-2 font-caption text-caption text-on-surface">
+<span class="block w-2 h-px bg-outline mt-2 shrink-0"></span>
+                                Caracterización florística y funcional
+                            </li>
+<li class="flex items-start gap-2 font-caption text-caption text-on-surface">
+<span class="block w-2 h-px bg-outline mt-2 shrink-0"></span>
+                                Análisis de resiliencia climática
+                            </li>
+</ul>
+</div>
+</div>
+</aside>
+</section>
+<!-- 3. Specific Gallery (Bento/Masonry placeholder) -->
+<section class="flex flex-col gap-8 pt-[32px]">
+<div class="flex items-center justify-between border-b border-outline pb-2">
+<h2 class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Archivo Visual de Campo</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 auto-rows-[250px]">
+<!-- Large Feature -->
+<div class="md:col-span-2 md:row-span-2 border border-outline rounded-sm overflow-hidden relative group bg-surface-container-low">
+<img alt="Paisaje de páramo PNN Los Nevados" class="w-full h-full object-cover filter grayscale-[20%] group-hover:grayscale-0 transition-all duration-500" data-alt="Fotografía panorámica del PNN Los Nevados mostrando la inmensidad del paisaje de páramo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdklgFnohVrohstxTw2KKDppRbAD_lMqS42qKIG3I7AeRPqRC-gc1CzKHCVwJGbvWD_xXhvbH3rSpiVipXrrKUNk69FPZBUaJo_Sf1CDUBTdHgleVuTmn9hFHxzP1Db_u83Vy9EYoz3EhoONNNsykV5Kcn15Besj_yo-ATRFazChe7YwpZptJM8xuG-bDvx0cTxpjom7fdiyTouGl8fBAdbsbIJ5sqaPqalaR4BfJJ2zFCG6POxA-3oayUY7FxazuMniUD0P8jyq_H"/>
+<div class="absolute bottom-0 left-0 bg-surface/90 backdrop-blur-sm border-t border-r border-outline px-4 py-2">
+<span class="font-technical-label text-technical-label text-on-surface uppercase">PNN Los Nevados</span>
+</div>
+</div>
+<!-- Small Tall -->
+<div class="border border-outline rounded-sm overflow-hidden relative group bg-surface-container-low">
+<img alt="Espeletia hartwegiana (frailejón)" class="w-full h-full object-cover filter grayscale-[20%] group-hover:grayscale-0 transition-all duration-500" data-alt="Detalle cercano de Espeletia hartwegiana, destacando sus características foliares." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn87mdina_fMyZ8WMPDjVuvdAvW3ZRKFSdfrtqyuGvWPX11QXorz32F9l8txxFN0jc2mSXf1H96j-PQZnX48REWBlZfzLygfsTOysOebUKN1oDQJl3ECFOjthzeLaQW4pJ7W-5X5aabNaJ88uWUiTK3WNqZkTQ07Oi4L2BjPGImZ7OjrGL-fg1O3LH4aApF_mobmcUA3vSk0rddDdG_jfkdvvASnk230FhFKnqXLl6wimM9hRjc-WKqKNoWWrQ5D6nsEpzr-TZMKjs"/>
+<div class="absolute bottom-0 left-0 bg-surface/90 backdrop-blur-sm border-t border-r border-outline px-4 py-2">
+<span class="font-technical-label text-technical-label text-on-surface uppercase">Espeletia hartwegiana</span>
+</div>
+</div>
+<!-- Small Square -->
+<div class="border border-outline rounded-sm overflow-hidden relative group bg-surface-container-low">
+<img alt="Investigadores en campo instalando sensores" class="w-full h-full object-cover filter grayscale-[20%] group-hover:grayscale-0 transition-all duration-500" data-alt="Investigadores trabajando en campo realizando la instalación de sensores en parcelas de monitoreo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6usaxBDc5d83_c5bSN-7d4dfJ2VkT-NfJyMg5J_IBCQnUYdGAUpmcBQWU6ZyVrkZobgsgFzQaseacbdxgT374acDJxIpcORyFPpkK7_7hie4C8wiyGCqj0n-p3V5XmsD8YQKCd3LYkYyH3YYSXhNB4loFhiNZ-L4mMcQH_TGm4fAVGn7gNRgLGGpTaqlUWT8S7HrwynatNl9voD5xJP3gSsLQ2U9BASfW70akPRS0hWZ9XYo4eGxZh273BjLAs1xPgV7OPWNVcj5Z"/>
+<div class="absolute bottom-0 left-0 bg-surface/90 backdrop-blur-sm border-t border-r border-outline px-4 py-2">
+<span class="font-technical-label text-technical-label text-on-surface uppercase">Monitoreo y Sensores</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Call to Action -->
+<section class="mt-[32px] border border-outline bg-surface-bright rounded-sm flex flex-col md:flex-row justify-between items-center p-8 md:p-12 gap-8 relative overflow-hidden">
+<!-- Decorative accent line -->
+<div class="absolute top-0 left-0 w-1 h-full bg-secondary"></div>
+<div class="flex flex-col gap-2 max-w-2xl z-10">
+<h3 class="font-h2 text-h2 text-primary">Acceso al Repositorio de Datos</h3>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant">
+                    Consulte el registro histórico de mediciones, publicaciones científicas derivadas y conjuntos de datos crudos (RAW) recolectados bajo esta línea de investigación.
+                </p>
+</div>
+<a class="z-10 inline-flex items-center gap-3 px-6 py-4 bg-primary border border-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-colors rounded-sm font-technical-label text-technical-label uppercase tracking-wider whitespace-nowrap" href="#">
+<span>Ver Publicaciones</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin py-16">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12">
+<div class="md:col-span-4 flex flex-col gap-6">
+<span class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim tracking-tight">POLEKA KASUÉ</span>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant max-w-xs italic">
+                Investigación científica y monitoreo de ecosistemas de alta montaña.
+            </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-2 flex flex-col gap-4">
+<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Navegación</span>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="historia.html">Historia</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-bold" href="investigacion.html">Investigación</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="datos.html">Datos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Aliados</a>
+</nav>
+</div>
+<div class="md:col-span-3 flex flex-col gap-4">
+<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Recursos</span>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Repositorio de Datos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Publicaciones</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Protocolos de Campo</a>
+</nav>
+</div>
+<div class="md:col-span-3 flex flex-col gap-4">
+<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Contacto</span>
+<p class="text-on-surface-variant">
+                Universidad EIA, Sede Palmas<br/>
+                Envigado, Antioquia<br/>
+<a class="underline" href="mailto:contacto@polekakasu.edu.co">contacto@polekakasu.edu.co</a>
+</p>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant">
+<span class="font-caption text-caption">© 2024 POLEKA KASUÉ. Universidad EIA.</span>
+<div class="flex gap-6 font-caption text-caption uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" href="#">Legal</a>
+<a class="hover:text-primary transition-colors" href="#">Privacidad</a>
+<a class="hover:text-primary transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="scroll-animations.js"></script>
+</body></html>

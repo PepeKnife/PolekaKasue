@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Repositorio de Publicaciones - POLEKA KASUÉ</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "on-secondary": "#ffffff",
+                            "inverse-on-surface": "#e9f2fd",
+                            "inverse-surface": "#28313a",
+                            "secondary-fixed": "#c6ebd9",
+                            "on-surface": "#141c24",
+                            "on-secondary-fixed-variant": "#2d4d40",
+                            "secondary-fixed-dim": "#abcebe",
+                            "on-primary": "#ffffff",
+                            "surface-dim": "#d2dbe6",
+                            "surface-container-low": "#ecf4ff",
+                            "on-error": "#ffffff",
+                            "background": "#f7f9ff",
+                            "primary-fixed": "#cae6ff",
+                            "surface-variant": "#dae3ef",
+                            "error-container": "#ffdad6",
+                            "surface-container-lowest": "#ffffff",
+                            "tertiary-fixed": "#dbe4e5",
+                            "secondary": "#446557",
+                            "on-secondary-container": "#4a6b5d",
+                            "on-primary-fixed": "#001e2f",
+                            "on-primary-container": "#7995ac",
+                            "surface-container": "#e6effa",
+                            "surface-tint": "#466176",
+                            "on-tertiary-fixed": "#151d1e",
+                            "error": "#ba1a1a",
+                            "inverse-primary": "#aecae2",
+                            "on-surface-variant": "#42474c",
+                            "primary-fixed-dim": "#aecae2",
+                            "on-secondary-fixed": "#002116",
+                            "tertiary-fixed-dim": "#bfc8c9",
+                            "primary-container": "#0f2d40",
+                            "outline": "#73787d",
+                            "tertiary-container": "#232c2d",
+                            "secondary-container": "#c6ebd9",
+                            "surface-container-highest": "#dae3ef",
+                            "surface-bright": "#f7f9ff",
+                            "tertiary": "#0f1718",
+                            "primary": "#001827",
+                            "on-tertiary": "#ffffff",
+                            "surface-container-high": "#e0e9f4",
+                            "on-tertiary-container": "#8a9394",
+                            "on-error-container": "#93000a",
+                            "on-primary-fixed-variant": "#2e4a5e",
+                            "on-background": "#141c24",
+                            "on-tertiary-fixed-variant": "#404849",
+                            "surface": "#f7f9ff",
+                            "outline-variant": "#c3c7cd"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "margin": "48px",
+                            "unit": "4px",
+                            "gutter": "24px",
+                            "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                            "h2": ["Space Grotesk"],
+                            "technical-label": ["Space Grotesk"],
+                            "narrative-italic": ["Newsreader"],
+                            "narrative-body": ["Newsreader"],
+                            "data-display": ["Space Grotesk"],
+                            "h1": ["Space Grotesk"],
+                            "caption": ["Newsreader"]
+                    },
+                    "fontSize": {
+                            "h2": ["32px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                            "technical-label": ["12px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                            "narrative-italic": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                            "narrative-body": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                            "data-display": ["24px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                            "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                            "caption": ["14px", { "lineHeight": "1.4", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        /* Custom scrollbar for minimalist feel */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f7f9ff;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c3c7cd;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased pt-[72px]">
+<!-- TopNavBar -->
+<nav class="bg-surface/95 dark:bg-on-surface/95 backdrop-blur-md fixed top-0 left-0 right-0 border-b border-outline-variant dark:border-outline z-50 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin py-4 max-w-container-max mx-auto">
+<a href="index.html" class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity">
+                POLEKA KASUÉ
+            </a>
+<div class="hidden md:flex space-x-8 font-technical-label text-technical-label uppercase tracking-wider">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="historia.html">Historia</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="investigacion.html">Investigación</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="datos.html">Datos</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="publicaciones.html">Publicaciones</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="#">Aliados</a>
+</div>
+<div class="font-technical-label text-technical-label uppercase tracking-wider text-primary dark:text-primary-fixed-dim">
+                Universidad EIA
+            </div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin py-16">
+<!-- Header Section -->
+<div class="mb-16 max-w-[800px]">
+<h1 class="font-h1 text-h1 text-primary mb-6">Repositorio Científico</h1>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant">
+                Archivo centralizado de literatura científica, ponencias e investigaciones de campo relacionadas con ecosistemas de alta montaña, glaciología y variabilidad climática.
+            </p>
+</div>
+<!-- Dashboard / Bento Grid Overview -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-16">
+<div class="border border-outline-variant bg-surface-container-lowest p-6 flex flex-col justify-between h-32 hover:bg-surface-container-low transition-colors duration-200">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase tracking-wider">Artículos</span>
+<div class="font-data-display text-data-display text-primary">08</div>
+</div>
+<div class="border border-outline-variant bg-surface-container-lowest p-6 flex flex-col justify-between h-32 hover:bg-surface-container-low transition-colors duration-200">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase tracking-wider">Ponencias</span>
+<div class="font-data-display text-data-display text-primary">30</div>
+</div>
+<div class="border border-outline-variant bg-tertiary text-on-tertiary p-6 flex flex-col justify-between h-32 md:col-span-2 relative overflow-hidden group">
+<div class="relative z-10 flex flex-col justify-between h-full">
+<span class="font-technical-label text-technical-label uppercase tracking-wider opacity-80">Colección Especial</span>
+<div class="font-h2 text-h2">Serie Pachamama</div>
+</div>
+<span class="material-symbols-outlined absolute right-[-20px] bottom-[-20px] text-[120px] opacity-10 group-hover:scale-110 transition-transform duration-500">menu_book</span>
+</div>
+</div>
+<!-- Main Layout: Sidebar + List -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+<!-- Filters Sidebar -->
+<aside class="md:col-span-3 sticky top-32 space-y-12">
+<!-- Search -->
+<div class="relative w-full">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-2 pl-0 pr-8 font-technical-label text-technical-label uppercase text-on-surface focus:ring-0 focus:border-primary placeholder:text-on-surface-variant transition-colors" placeholder="BUSCAR POR TÍTULO O AUTOR..." type="text"/>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 text-on-surface-variant cursor-pointer hover:text-primary">search</span>
+</div>
+<!-- Filter Group: Tipos -->
+<div>
+<h3 class="font-technical-label text-technical-label text-primary uppercase tracking-wider border-b border-outline-variant pb-2 mb-4">Filtrar por Tipo</h3>
+<ul class="space-y-1">
+<li>
+<button class="w-full flex justify-between items-center py-2 group">
+<div class="flex items-center gap-2">
+<span class="w-3 h-[1px] bg-outline-variant group-hover:bg-primary transition-colors"></span>
+<span class="font-caption text-caption text-on-surface-variant group-hover:text-primary transition-colors">Artículos Científicos</span>
+</div>
+<span class="font-technical-label text-technical-label text-on-surface-variant bg-surface-container-high px-2 py-0.5">8</span>
+</button>
+</li>
+<li>
+<button class="w-full flex justify-between items-center py-2 group">
+<div class="flex items-center gap-2">
+<span class="w-3 h-[1px] bg-outline-variant group-hover:bg-primary transition-colors"></span>
+<span class="font-caption text-caption text-on-surface-variant group-hover:text-primary transition-colors">Libros (Col. Eureka)</span>
+</div>
+<span class="font-technical-label text-technical-label text-on-surface-variant bg-surface-container-high px-2 py-0.5">12</span>
+</button>
+</li>
+<li>
+<button class="w-full flex justify-between items-center py-2 group">
+<div class="flex items-center gap-2">
+<span class="w-3 h-[1px] bg-outline-variant group-hover:bg-primary transition-colors"></span>
+<span class="font-caption text-caption text-on-surface-variant group-hover:text-primary transition-colors">Capítulos de libro</span>
+</div>
+<span class="font-technical-label text-technical-label text-on-surface-variant bg-surface-container-high px-2 py-0.5">6</span>
+</button>
+</li>
+<li>
+<button class="w-full flex justify-between items-center py-2 group">
+<div class="flex items-center gap-2">
+<span class="w-3 h-[1px] bg-primary transition-colors"></span>
+<span class="font-caption text-caption text-primary font-bold transition-colors">Ponencias</span>
+</div>
+<span class="font-technical-label text-technical-label text-on-secondary-container bg-secondary-container px-2 py-0.5">30</span>
+</button>
+</li>
+<li>
+<button class="w-full flex justify-between items-center py-2 group">
+<div class="flex items-center gap-2">
+<span class="w-3 h-[1px] bg-outline-variant group-hover:bg-primary transition-colors"></span>
+<span class="font-caption text-caption text-on-surface-variant group-hover:text-primary transition-colors">Tesis</span>
+</div>
+<span class="font-technical-label text-technical-label text-on-surface-variant bg-surface-container-high px-2 py-0.5">11</span>
+</button>
+</li>
+</ul>
+</div>
+</aside>
+<!-- Products List -->
+<section class="md:col-span-9 border-t border-outline-variant pt-2">
+<!-- Toolbar -->
+<div class="flex justify-between items-center py-4 border-b border-outline-variant mb-8">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase">Mostrando 73 resultados</span>
+<div class="flex items-center gap-4">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase">Ordenar por:</span>
+<select class="bg-transparent border-0 border-b border-outline-variant py-1 pl-0 pr-8 font-technical-label text-technical-label uppercase text-primary focus:ring-0 cursor-pointer">
+<option>Año (Más reciente)</option>
+<option>Año (Más antiguo)</option>
+<option>Título (A-Z)</option>
+</select>
+</div>
+</div>
+<div class="space-y-0">
+<!-- Item 1 -->
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-surface-container-highest text-on-surface font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide border border-outline-variant">Artículo</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">Varios</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Publicaciones en Revistas Indexadas</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Investigaciones de alto impacto sobre hidrología, escenarios de cambio climático y dinámicas atmosféricas en los Andes tropicales (Publicado en Journal of Mountain Science, Water Resources Research, etc.).</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span> PDF
+                            </button>
+</div>
+</article>
+<!-- Item 2 -->
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-surface-container-highest text-on-surface font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide border border-outline-variant">Libro</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">2018</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Libro: Bosque Andino (2018)</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Obra detallada sobre la flora de la media y alta montaña en la cuenca del río Claro, Caldas, con enfoque en taxonomía y conservación.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">menu_book</span> Catálogo
+                            </button>
+</div>
+</article>
+<!-- Item 3 -->
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-tertiary text-on-tertiary font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide">Colección Eureka</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">Serie Pachamama</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Colección Eureka - Serie Pachamama</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Producción técnica y académica de la Universidad EIA orientada a la apropiación social del conocimiento y la ingeniería ambiental.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span> Leer
+                            </button>
+</div>
+</article>
+<!-- Item 4 -->
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-surface-dim text-on-surface font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide border border-outline-variant">Tesis Doctoral</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">Investigación</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Tesis Doctorales (Ruiz, D. / Gutiérrez, M.E.)</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Investigaciones avanzadas sobre estrategias de adaptación al cambio climático y dinámica ecohidrológica de tipos funcionales de vegetación.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span> PDF
+                            </button>
+</div>
+</article>
+<!-- Item 5 -->
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-surface-container-highest text-on-surface font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide border border-outline-variant">Capítulo de Libro</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">2021</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Capítulo: Los páramos de Colombia (2021)</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Análisis de las características biofísicas, la ecohidrología y los desafíos del cambio climático en los ecosistemas de páramo colombianos.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span> Leer
+                            </button>
+</div>
+</article>
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-surface-container-highest text-on-surface font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide border border-outline-variant">Capítulo de Libro</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">2019</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Capítulo: Análisis de vulnerabilidad a inundaciones y sequías (2019)</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Estudio prospectivo sobre los riesgos hidroclimáticos asociados a la variabilidad climática en la macrocuenca Magdalena-Cauca.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span> DOI
+                            </button>
+</div>
+</article>
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-surface-container-highest text-on-surface font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide border border-outline-variant">Capítulo de Libro</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">2018</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Capítulo: Bosques Andinos en Antioquia (2018)</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Diagnóstico del estado actual y los retos estratégicos para la conservación de los bosques de montaña en el departamento.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span> Leer
+                            </button>
+</div>
+</article>
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-surface-dim text-on-surface font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide border border-outline-variant">Tesis de Maestría</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">Formación</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Tesis de Maestría (Camelo, L.M. / Cortés, L.T.)</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Estudios especializados en comunidades de plantas en forma de cojín y selección de áreas estratégicas para la conservación.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span> PDF
+                            </button>
+</div>
+</article>
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-secondary-container text-on-secondary-container font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide">Ponencia</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">Desde 2008</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Participación en Eventos Científicos</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Cerca de 30 ponencias presentadas en congresos nacionales e internacionales, difundiendo los hallazgos del observatorio desde 2008.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span> PDF
+                            </button>
+</div>
+</article>
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-surface-dim text-on-surface font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide border border-outline-variant">Tesis de Pregrado</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">Desde 2007</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Tesis de Pregrado (Ingeniería Ambiental)</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">11 trabajos enfocados en dinámica poblacional de frailejones, mapeo de servicios ecosistémicos y usos del suelo desde el año 2007.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span> PDF
+                            </button>
+</div>
+</article>
+<article class="group border-b border-outline-variant py-8 flex flex-col md:flex-row gap-6 hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-3">
+<span class="bg-surface-container-highest text-on-surface font-technical-label text-technical-label px-2 py-1 uppercase tracking-wide border border-outline-variant">Capítulo de Libro</span>
+<span class="font-technical-label text-technical-label text-outline uppercase">2011</span>
+</div>
+<h3 class="font-narrative-italic text-narrative-italic text-primary mb-2 group-hover:text-surface-tint transition-colors">Capítulo: Climate Change and Biodiversity in the Tropical Andes (2011)</h3>
+<p class="font-narrative-body text-caption text-on-surface-variant">Investigación internacional sobre el impacto del calentamiento global en la diversidad biológica de la cordillera andina.</p>
+</div>
+<div class="flex-shrink-0 flex md:flex-col items-center justify-end gap-4 md:gap-2 pt-2 md:pt-0">
+<button class="font-technical-label text-technical-label text-primary border border-outline-variant px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span> Leer
+                            </button>
+</div>
+</article></div>
+<!-- Pagination -->
+<div class="flex justify-center items-center gap-2 mt-12">
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center border border-primary bg-primary text-on-primary font-technical-label text-technical-label">1</button>
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant text-on-surface-variant hover:bg-surface-container-high font-technical-label text-technical-label transition-colors">2</button>
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant text-on-surface-variant hover:bg-surface-container-high font-technical-label text-technical-label transition-colors">3</button>
+<span class="text-on-surface-variant mx-2">...</span>
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin py-16">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12">
+<div class="md:col-span-4 flex flex-col gap-6">
+<span class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim tracking-tight">POLEKA KASUÉ</span>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant max-w-xs italic">
+                Investigación científica y monitoreo de ecosistemas de alta montaña.
+            </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-2 flex flex-col gap-4">
+<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Navegación</span>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="historia.html">Historia</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="investigacion.html">Investigación</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="datos.html">Datos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Aliados</a>
+</nav>
+</div>
+<div class="md:col-span-3 flex flex-col gap-4">
+<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Recursos</span>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Repositorio de Datos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Publicaciones</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Protocolos de Campo</a>
+</nav>
+</div>
+<div class="md:col-span-3 flex flex-col gap-4">
+<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Contacto</span>
+<p class="text-on-surface-variant">
+                Universidad EIA, Sede Palmas<br/>
+                Envigado, Antioquia<br/>
+<a class="underline" href="mailto:contacto@polekakasu.edu.co">contacto@polekakasu.edu.co</a>
+</p>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant">
+<span class="font-caption text-caption">© 2024 POLEKA KASUÉ. Universidad EIA.</span>
+<div class="flex gap-6 font-caption text-caption uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" href="#">Legal</a>
+<a class="hover:text-primary transition-colors" href="#">Privacidad</a>
+<a class="hover:text-primary transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="scroll-animations.js"></script>
+</body></html>

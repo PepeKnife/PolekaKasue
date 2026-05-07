@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>POLEKA KASUÉ - Data and Science Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#e9f2fd",
+                        "inverse-surface": "#28313a",
+                        "secondary-fixed": "#c6ebd9",
+                        "on-surface": "#141c24",
+                        "on-secondary-fixed-variant": "#2d4d40",
+                        "secondary-fixed-dim": "#abcebe",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d2dbe6",
+                        "surface-container-low": "#ecf4ff",
+                        "on-error": "#ffffff",
+                        "background": "#f7f9ff",
+                        "primary-fixed": "#cae6ff",
+                        "surface-variant": "#dae3ef",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#dbe4e5",
+                        "secondary": "#446557",
+                        "on-secondary-container": "#4a6b5d",
+                        "on-primary-fixed": "#001e2f",
+                        "on-primary-container": "#7995ac",
+                        "surface-container": "#e6effa",
+                        "surface-tint": "#466176",
+                        "on-tertiary-fixed": "#151d1e",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#aecae2",
+                        "on-surface-variant": "#42474c",
+                        "primary-fixed-dim": "#aecae2",
+                        "on-secondary-fixed": "#002116",
+                        "tertiary-fixed-dim": "#bfc8c9",
+                        "primary-container": "#0f2d40",
+                        "outline": "#73787d",
+                        "tertiary-container": "#232c2d",
+                        "secondary-container": "#c6ebd9",
+                        "surface-container-highest": "#dae3ef",
+                        "surface-bright": "#f7f9ff",
+                        "tertiary": "#0f1718",
+                        "primary": "#001827",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e0e9f4",
+                        "on-tertiary-container": "#8a9394",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#2e4a5e",
+                        "on-background": "#141c24",
+                        "on-tertiary-fixed-variant": "#404849",
+                        "surface": "#f7f9ff",
+                        "outline-variant": "#c3c7cd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin": "48px",
+                        "unit": "4px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Space Grotesk"],
+                        "technical-label": ["Space Grotesk"],
+                        "narrative-italic": ["Newsreader"],
+                        "narrative-body": ["Newsreader"],
+                        "data-display": ["Space Grotesk"],
+                        "h1": ["Space Grotesk"],
+                        "caption": ["Newsreader"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "technical-label": ["12px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "narrative-italic": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "narrative-body": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "data-display": ["24px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "caption": ["14px", { "lineHeight": "1.4", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-narrative-body min-h-screen flex flex-col antialiased pt-[72px]">
+<!-- TopNavBar -->
+<nav class="bg-surface/95 dark:bg-on-surface/95 backdrop-blur-md fixed top-0 left-0 right-0 border-b border-outline-variant dark:border-outline z-50 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin py-4 max-w-container-max mx-auto">
+<a href="index.html" class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity">
+                POLEKA KASUÉ
+            </a>
+<div class="hidden md:flex space-x-8 font-technical-label text-technical-label uppercase tracking-wider">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="historia.html">Historia</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="investigacion.html">Investigación</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="datos.html">Datos</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="publicaciones.html">Publicaciones</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="#">Aliados</a>
+</div>
+<div class="font-technical-label text-technical-label uppercase tracking-wider text-primary dark:text-primary-fixed-dim">
+                Universidad EIA
+            </div>
+</div>
+</nav>
+<main class="flex-grow">
+<!-- Header Section -->
+<section class="max-w-container-max mx-auto px-margin py-16 md:py-24">
+<div class="max-w-3xl">
+<span class="inline-block px-2 py-1 bg-secondary text-on-secondary font-technical-label text-technical-label uppercase tracking-wider mb-6">Centro de Datos</span>
+<h1 class="font-h1 text-h1 text-primary mb-6">Monitoreo Ambiental de Alta Montaña</h1>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant">Acceda a la red de sensores desplegados en el páramo, abarcando gradientes altitudinales críticos desde los 1600 hasta los 4600 msnm. Nuestro sistema recopila métricas esenciales para la investigación del cambio climático y la glaciología, garantizando la integridad y precisión de los datos a largo plazo.</p>
+</div>
+</section>
+<!-- Interactive Map Section -->
+<section class="border-y border-outline-variant bg-surface-container-lowest relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-surface-container/50 pointer-events-none"></div>
+<div class="max-w-container-max mx-auto px-margin py-8 relative">
+<!-- Map Controls Overlay -->
+<div class="absolute top-16 left-margin z-10 w-72 bg-surface/95 backdrop-blur-sm border border-outline-variant p-6 hidden md:block">
+<h3 class="font-technical-label text-technical-label uppercase tracking-wider text-primary mb-6 border-b border-outline-variant pb-2">Control de Sensores</h3>
+<div class="space-y-6">
+<div>
+<label class="block font-technical-label text-technical-label text-on-surface-variant mb-3">Rango Altitudinal (msnm)</label>
+<div class="flex items-center gap-4">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 font-data-display text-data-display text-primary px-0 py-1 text-center" type="number" value="1600"/>
+<span class="text-outline-variant">-</span>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 font-data-display text-data-display text-primary px-0 py-1 text-center" type="number" value="4600"/>
+</div>
+</div>
+<div>
+<label class="block font-technical-label text-technical-label text-on-surface-variant mb-3">Redes Activas</label>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-4 h-4 border border-outline-variant group-hover:border-primary flex items-center justify-center bg-primary">
+<span class="material-symbols-outlined text-[12px] text-on-primary">check</span>
+</div>
+<span class="font-technical-label text-technical-label uppercase text-on-surface">Meteorología</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-4 h-4 border border-outline-variant group-hover:border-primary flex items-center justify-center bg-primary">
+<span class="material-symbols-outlined text-[12px] text-on-primary">check</span>
+</div>
+<span class="font-technical-label text-technical-label uppercase text-on-surface">Hidrología</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-4 h-4 border border-outline-variant flex items-center justify-center">
+</div>
+<span class="font-technical-label text-technical-label uppercase text-on-surface-variant">Sismicidad</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Map Visualization Area -->
+<div class="w-full h-[600px] border border-outline-variant bg-tertiary-fixed relative flex items-center justify-center overflow-hidden">
+<!-- Stand-in for an actual interactive map -->
+<img alt="Topographic map visualization" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-multiply grayscale contrast-125" data-alt="A highly detailed, technical topographic map visualization of a mountainous region, rendered in a minimalist scientific style. The map features precise contour lines in crisp stone gray against a pristine white background. Subtle shading indicates elevation changes, while minimalist markers pinpoint sensor locations. The overall aesthetic is rigorous, sterile, and authoritative, suitable for a professional glaciology data interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi3EcrNGDrY0eeqdP8iGP0nwE-a6_ppPzfAunHElULXytiUPEH_VchOId_dzyZj0vYWIvmTXV58R8Xyt3UkGmo1tPJ-HaagazkhUhxTqL_C15O-lRtNLEvNdDQFeQRv0DDbJ0XRnFmnIDic4wcIAQvAw50FCwcsdUZV7G0aSOzHmtu1u8wz3iJ6DFpD6D2OdAfsKqfvKciRtkDqg68dMadXjO77gat834nDVDfq02sZywi38sQ1laQWfaxFXq2_UMU9-QebJvFSeba"/>
+<!-- Faux Sensor Markers -->
+<div class="absolute top-1/4 left-1/3 w-3 h-3 bg-secondary rounded-full ring-4 ring-secondary/20 animate-pulse"></div>
+<div class="absolute top-1/2 left-1/2 w-3 h-3 bg-secondary rounded-full ring-4 ring-secondary/20 animate-pulse" style="animation-delay: 500ms"></div>
+<div class="absolute bottom-1/3 right-1/4 w-3 h-3 bg-secondary rounded-full ring-4 ring-secondary/20 animate-pulse" style="animation-delay: 1000ms"></div>
+<!-- Overlay Grid -->
+<div class="absolute inset-0" style="background-image: linear-gradient(to right, rgba(209, 213, 216, 0.2) 1px, transparent 1px), linear-gradient(to bottom, rgba(209, 213, 216, 0.2) 1px, transparent 1px); background-size: 48px 48px;"></div>
+</div>
+<!-- Legend -->
+<div class="mt-4 flex flex-wrap gap-6 items-center justify-end font-technical-label text-technical-label text-on-surface-variant uppercase tracking-wider">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 bg-secondary rounded-full block"></span> Sensor Activo
+                    </div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 bg-outline rounded-full block"></span> Fuera de Línea
+                    </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">timeline</span> Serie Temporal
+                    </div>
+</div>
+</div>
+</section>
+<!-- Primary Information Modules -->
+<section class="max-w-container-max mx-auto px-margin py-24">
+<div class="mb-12 border-b border-outline-variant pb-4">
+<h2 class="font-h2 text-h2 text-primary">Repositorios de Datos Estructurados</h2>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant mt-2 max-w-3xl">Colecciones primarias mantenidas por la estación. Los conjuntos de datos son actualizados periódicamente y sujetos a rigurosos controles de calidad antes de su publicación.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-outline-variant border border-outline-variant">
+<!-- Module: Registros Climáticos -->
+<div class="bg-surface p-8 md:p-12 group hover:bg-surface-container-lowest transition-colors duration-300">
+<div class="flex items-start justify-between mb-8">
+<span class="material-symbols-outlined text-4xl text-secondary" style="font-variation-settings: 'FILL' 0;">thermostat</span>
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase px-2 py-1 border border-outline-variant">DS-01</span>
+</div>
+<h3 class="font-h2 text-h2 text-primary mb-4">Registros Climáticos</h3>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant mb-8 line-clamp-3">Red de 28 sensores HOBO desplegados estratégicamente. Series temporales continuas recopiladas desde 2008, proporcionando 12 años de datos climáticos de alta resolución para investigación.</p>
+<div class="pt-6 border-t border-outline-variant flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase mb-1">Continuidad</span>
+<span class="font-data-display text-data-display text-primary text-xl">12 Años</span>
+</div>
+<button class="flex items-center justify-center w-10 h-10 border border-outline-variant rounded-full text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Module: Parcelas Permanentes -->
+<div class="bg-surface p-8 md:p-12 group hover:bg-surface-container-lowest transition-colors duration-300">
+<div class="flex items-start justify-between mb-8">
+<span class="material-symbols-outlined text-4xl text-secondary" style="font-variation-settings: 'FILL' 0;">grid_view</span>
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase px-2 py-1 border border-outline-variant">DS-02</span>
+</div>
+<h3 class="font-h2 text-h2 text-primary mb-4">Parcelas Permanentes</h3>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant mb-8 line-clamp-3">Red de monitoreo ecológico a largo plazo que cuenta con más de 80 parcelas de vegetación. Datos longitudinales de reclutamiento, crecimiento y mortalidad de especies altoandinas.</p>
+<div class="pt-6 border-t border-outline-variant flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase mb-1">Área Monitoreada</span>
+<span class="font-data-display text-data-display text-primary text-xl">+80 Parcelas</span>
+</div>
+<button class="flex items-center justify-center w-10 h-10 border border-outline-variant rounded-full text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Module: Datos Florísticos -->
+<div class="bg-surface p-8 md:p-12 group hover:bg-surface-container-lowest transition-colors duration-300">
+<div class="flex items-start justify-between mb-8">
+<span class="material-symbols-outlined text-4xl text-secondary" style="font-variation-settings: 'FILL' 0;">local_florist</span>
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase px-2 py-1 border border-outline-variant">DS-03</span>
+</div>
+<h3 class="font-h2 text-h2 text-primary mb-4">Registros Florísticos</h3>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant mb-8 line-clamp-3">Catálogo taxonómico detallado que registra 400 especies en bosque andino y 160 especies en ecosistemas de páramo. Incluye registros de herbario y metadatos de recolección.</p>
+<div class="pt-6 border-t border-outline-variant flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase mb-1">Taxones Registrados</span>
+<span class="font-data-display text-data-display text-primary text-xl">560 Especies</span>
+</div>
+<button class="flex items-center justify-center w-10 h-10 border border-outline-variant rounded-full text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Module: Banco Fotográfico -->
+<div class="bg-surface p-8 md:p-12 group hover:bg-surface-container-lowest transition-colors duration-300">
+<div class="flex items-start justify-between mb-8">
+<span class="material-symbols-outlined text-4xl text-secondary" style="font-variation-settings: 'FILL' 0;">photo_camera</span>
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase px-2 py-1 border border-outline-variant">DS-04</span>
+</div>
+<h3 class="font-h2 text-h2 text-primary mb-4">Banco Fotográfico</h3>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant mb-8 line-clamp-3">Archivo visual sistemático con más de 7,000 fotografías capturadas desde 2005. Documentación histórica del retroceso glaciar, evolución de lagunas y cambios en la cobertura vegetal.</p>
+<div class="pt-6 border-t border-outline-variant flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-technical-label text-technical-label text-on-surface-variant uppercase mb-1">Archivo Visual</span>
+<span class="font-data-display text-data-display text-primary text-xl">+7,000 Fotos</span>
+</div>
+<button class="flex items-center justify-center w-10 h-10 border border-outline-variant rounded-full text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-12 flex justify-center">
+<button class="bg-primary text-on-primary font-technical-label text-technical-label uppercase tracking-wider px-8 py-4 hover:bg-primary/90 transition-colors rounded">
+Descarga de datos mensuales
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin py-16">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12">
+<div class="md:col-span-4 flex flex-col gap-6">
+<span class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim tracking-tight">POLEKA KASUÉ</span>
+<p class="font-narrative-body text-narrative-body text-on-surface-variant max-w-xs italic">
+                Investigación científica y monitoreo de ecosistemas de alta montaña.
+            </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-2 flex flex-col gap-4">
+<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Navegación</span>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="historia.html">Historia</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="investigacion.html">Investigación</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="datos.html">Datos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Aliados</a>
+</nav>
+</div>
+<div class="md:col-span-3 flex flex-col gap-4">
+<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Recursos</span>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Repositorio de Datos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Publicaciones</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Protocolos de Campo</a>
+</nav>
+</div>
+<div class="md:col-span-3 flex flex-col gap-4">
+<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Contacto</span>
+<p class="text-on-surface-variant">
+                Universidad EIA, Sede Palmas<br/>
+                Envigado, Antioquia<br/>
+<a class="underline" href="mailto:contacto@polekakasu.edu.co">contacto@polekakasu.edu.co</a>
+</p>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant">
+<span class="font-caption text-caption">© 2024 POLEKA KASUÉ. Universidad EIA.</span>
+<div class="flex gap-6 font-caption text-caption uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" href="#">Legal</a>
+<a class="hover:text-primary transition-colors" href="#">Privacidad</a>
+<a class="hover:text-primary transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="scroll-animations.js"></script>
+</body></html>
