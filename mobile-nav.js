@@ -27,7 +27,7 @@
     });
 
     window.addEventListener('resize', () => {
-      if (window.innerWidth >= 768) setOpen(false);
+      if (window.innerWidth >= 1024) setOpen(false);
     });
   }
 

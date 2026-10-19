@@ -1,188 +1,44 @@
 <!DOCTYPE html>
 
-<html class="light" lang="es"><head>
+<html lang="es"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>POLEKA KASUÉ - Home</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Newsreader:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-          darkMode: "class",
-          theme: {
-            extend: {
-              "colors": {
-                      "on-secondary": "#ffffff",
-                      "inverse-on-surface": "#e9f2fd",
-                      "inverse-surface": "#28313a",
-                      "secondary-fixed": "#c6ebd9",
-                      "on-surface": "#141c24",
-                      "on-secondary-fixed-variant": "#2d4d40",
-                      "secondary-fixed-dim": "#abcebe",
-                      "on-primary": "#ffffff",
-                      "surface-dim": "#d2dbe6",
-                      "surface-container-low": "#ecf4ff",
-                      "on-error": "#ffffff",
-                      "background": "#f7f9ff",
-                      "primary-fixed": "#cae6ff",
-                      "surface-variant": "#dae3ef",
-                      "error-container": "#ffdad6",
-                      "surface-container-lowest": "#ffffff",
-                      "tertiary-fixed": "#dbe4e5",
-                      "secondary": "#446557",
-                      "on-secondary-container": "#4a6b5d",
-                      "on-primary-fixed": "#001e2f",
-                      "on-primary-container": "#7995ac",
-                      "surface-container": "#e6effa",
-                      "surface-tint": "#466176",
-                      "on-tertiary-fixed": "#151d1e",
-                      "error": "#ba1a1a",
-                      "inverse-primary": "#aecae2",
-                      "on-surface-variant": "#42474c",
-                      "primary-fixed-dim": "#aecae2",
-                      "on-secondary-fixed": "#002116",
-                      "tertiary-fixed-dim": "#bfc8c9",
-                      "primary-container": "#0f2d40",
-                      "outline": "#73787d",
-                      "tertiary-container": "#232c2d",
-                      "secondary-container": "#c6ebd9",
-                      "surface-container-highest": "#dae3ef",
-                      "surface-bright": "#f7f9ff",
-                      "tertiary": "#0f1718",
-                      "primary": "#001827",
-                      "on-tertiary": "#ffffff",
-                      "surface-container-high": "#e0e9f4",
-                      "on-tertiary-container": "#8a9394",
-                      "on-error-container": "#93000a",
-                      "on-primary-fixed-variant": "#2e4a5e",
-                      "on-background": "#141c24",
-                      "on-tertiary-fixed-variant": "#404849",
-                      "surface": "#f7f9ff",
-                      "outline-variant": "#c3c7cd"
-              },
-              "borderRadius": {
-                      "DEFAULT": "0.25rem",
-                      "lg": "0.5rem",
-                      "xl": "0.75rem",
-                      "full": "9999px"
-              },
-              "spacing": {
-                      "margin": "48px",
-                      "unit": "4px",
-                      "gutter": "24px",
-                      "container-max": "1280px"
-              },
-              "fontFamily": {
-                      "h2": [
-                              "Space Grotesk"
-                      ],
-                      "technical-label": [
-                              "Space Grotesk"
-                      ],
-                      "narrative-italic": [
-                              "Newsreader"
-                      ],
-                      "narrative-body": [
-                              "Newsreader"
-                      ],
-                      "data-display": [
-                              "Space Grotesk"
-                      ],
-                      "h1": [
-                              "Space Grotesk"
-                      ],
-                      "caption": [
-                              "Newsreader"
-                      ]
-              },
-              "fontSize": {
-                      "h2": [
-                              "32px",
-                              {
-                                      "lineHeight": "1.2",
-                                      "fontWeight": "500"
-                              }
-                      ],
-                      "technical-label": [
-                              "12px",
-                              {
-                                      "lineHeight": "1.2",
-                                      "fontWeight": "600"
-                              }
-                      ],
-                      "narrative-italic": [
-                              "18px",
-                              {
-                                      "lineHeight": "1.6",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "narrative-body": [
-                              "18px",
-                              {
-                                      "lineHeight": "1.6",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "data-display": [
-                              "24px",
-                              {
-                                      "lineHeight": "1",
-                                      "letterSpacing": "0.05em",
-                                      "fontWeight": "700"
-                              }
-                      ],
-                      "h1": [
-                              "48px",
-                              {
-                                      "lineHeight": "1.1",
-                                      "letterSpacing": "-0.02em",
-                                      "fontWeight": "600"
-                              }
-                      ],
-                      "caption": [
-                              "14px",
-                              {
-                                      "lineHeight": "1.4",
-                                      "fontWeight": "400"
-                              }
-                      ]
-              }
-      },
-          },
-        }
-      </script>
+<script src="tailwind-config.js"></script>
 </head>
-<body class="bg-background text-on-background min-h-screen flex flex-col antialiased pt-[72px]">
+<body class="bg-paper text-ink font-body min-h-screen flex flex-col antialiased pt-[72px]">
 <!-- TopNavBar -->
-<nav class="bg-surface/95 dark:bg-on-surface/95 backdrop-blur-md fixed top-0 left-0 right-0 border-b border-outline-variant dark:border-outline z-50 transition-all duration-300">
-<div class="flex justify-between items-center w-full px-margin py-4 max-w-container-max mx-auto">
-<a href="index.html" class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity">
-                POLEKA KASUÉ
-            </a>
-<div class="hidden md:flex space-x-8 font-technical-label text-technical-label uppercase tracking-wider">
-<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="historia.html">Historia</a>
-<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="investigacion.html">Investigación</a>
-<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="datos.html">Datos</a>
-<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="publicaciones.html">Publicaciones</a>
-<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="#">Aliados</a>
+<nav class="bg-paper/90 backdrop-blur-md fixed top-0 left-0 right-0 h-[72px] border-b border-rule z-50">
+<div class="flex justify-between items-center h-full w-full px-6 md:px-margin max-w-container-max mx-auto">
+<a href="index.html" class="flex flex-col leading-none hover:opacity-80 transition-opacity">
+<span class="font-display font-bold text-[22px] tracking-tight text-ink">POLEKA KASUÉ</span>
+<span class="font-body text-[13px] font-medium text-ink-muted mt-1">Universidad EIA</span>
+</a>
+<div class="hidden lg:flex items-center gap-1 font-body text-[15px] font-medium">
+<a class="px-4 py-2 rounded-full text-ink hover:bg-mist transition-colors duration-200" href="historia.html">Historia</a>
+<a class="px-4 py-2 rounded-full text-ink hover:bg-mist transition-colors duration-200" href="investigacion.html">Investigación</a>
+<a class="px-4 py-2 rounded-full text-ink hover:bg-mist transition-colors duration-200" href="datos.html">Datos</a>
+<a class="px-4 py-2 rounded-full text-ink hover:bg-mist transition-colors duration-200" href="publicaciones.html">Publicaciones</a>
+<a class="px-4 py-2 rounded-full text-ink hover:bg-mist transition-colors duration-200" href="#">Aliados</a>
 </div>
-<div class="hidden md:block font-technical-label text-technical-label uppercase tracking-wider text-primary dark:text-primary-fixed-dim">
-                Universidad EIA
-            </div>
-<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación" class="md:hidden flex items-center justify-center w-10 h-10 text-primary dark:text-primary-fixed-dim" data-mobile-nav-toggle="" type="button">
-<span class="material-symbols-outlined" data-icon-open="">menu</span>
-<span class="material-symbols-outlined hidden" data-icon-close="">close</span>
+<a href="datos.html" class="hidden lg:inline-flex items-center bg-paramo text-white font-body text-[15px] font-semibold px-6 py-3 rounded-full hover:bg-paramo-dark transition-colors duration-200">Centro de datos</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación" class="lg:hidden flex items-center justify-center w-11 h-11 rounded-full text-ink hover:bg-mist" data-mobile-nav-toggle="" type="button">
+<svg aria-hidden="true" data-icon-open="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+<svg aria-hidden="true" class="hidden" data-icon-close="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
 </button>
 </div>
-<div class="hidden md:hidden border-t border-outline-variant bg-surface/98 dark:bg-on-surface/98 backdrop-blur-md" data-mobile-nav-panel="" id="mobile-menu">
-<nav class="flex flex-col max-w-container-max mx-auto px-margin py-2 font-technical-label text-technical-label uppercase tracking-wider">
-<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="historia.html">Historia</a>
-<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="investigacion.html">Investigación</a>
-<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="datos.html">Datos</a>
-<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="publicaciones.html">Publicaciones</a>
-<a class="py-3 text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Aliados</a>
+<div class="hidden lg:hidden border-t border-rule bg-paper" data-mobile-nav-panel="" id="mobile-menu">
+<nav class="flex flex-col max-w-container-max mx-auto px-6 md:px-margin py-2 font-body text-base font-medium">
+<a class="py-3 border-b border-rule text-ink hover:text-paramo transition-colors" href="historia.html">Historia</a>
+<a class="py-3 border-b border-rule text-ink hover:text-paramo transition-colors" href="investigacion.html">Investigación</a>
+<a class="py-3 border-b border-rule text-ink hover:text-paramo transition-colors" href="datos.html">Datos</a>
+<a class="py-3 border-b border-rule text-ink hover:text-paramo transition-colors" href="publicaciones.html">Publicaciones</a>
+<a class="py-3 text-ink hover:text-paramo transition-colors" href="#">Aliados</a>
+<a class="my-4 self-start bg-paramo text-white font-semibold px-6 py-3 rounded-full hover:bg-paramo-dark transition-colors" href="datos.html">Centro de datos</a>
 </nav>
 </div>
 </nav>
@@ -193,10 +49,10 @@
 <div class="relative z-10 max-w-2xl mx-auto text-center flex flex-col items-center">
 <h1 class="font-h1 text-h1 text-on-primary mb-12 drop-shadow-sm">POLEKA KASUÉ - Observatorio de Alta Montaña</h1>
 <div class="flex flex-col sm:flex-row gap-gutter w-full justify-center">
-<a href="investigacion.html" class="bg-primary-fixed text-on-primary-fixed font-technical-label text-technical-label uppercase tracking-wider py-4 px-8 border border-transparent hover:bg-primary-fixed-dim transition-colors duration-200">
+<a href="investigacion.html" class="bg-primary-fixed text-on-primary-fixed font-technical-label text-technical-label py-4 px-8 border border-transparent hover:bg-primary-fixed-dim transition-colors duration-200 rounded-full">
                         Soy Investigador
                     </a>
-<a href="historia.html" class="bg-transparent text-on-primary font-technical-label text-technical-label uppercase tracking-wider py-4 px-8 border border-on-primary hover:bg-on-primary/10 transition-colors duration-200">
+<a href="historia.html" class="bg-transparent text-on-primary font-technical-label text-technical-label py-4 px-8 border border-on-primary hover:bg-on-primary/10 transition-colors duration-200 rounded-full">
                         Quiero Aprender
                     </a>
 </div>
@@ -214,47 +70,32 @@
 <!-- Research Lines Module -->
 <section class="py-16 px-margin max-w-container-max mx-auto bg-surface-container-low border-y border-outline-variant" id="investigacion">
 <div class="mb-12">
-<span class="font-technical-label text-technical-label uppercase text-on-surface-variant tracking-wider">01 — Líneas de Investigación</span>
+<span class="font-technical-label text-technical-label text-on-surface-variant">01 — Líneas de Investigación</span>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-0 border border-outline-variant">
 <!-- Card 1 -->
 <div class="border-b md:border-b-0 md:border-r border-outline-variant p-6">
-<div class="mb-8 text-primary">
-<span class="material-symbols-outlined text-[32px]" data-icon="thermometer">thermometer</span>
-</div>
-<h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Cambio Climático</h3>
+<h3 class="font-technical-label text-technical-label text-primary mb-4">Cambio Climático</h3>
 <p class="font-caption text-caption text-on-surface-variant">Análisis de glaciaciones (morrenas) de hace 20k-30k años y modelamiento de escenarios futuros.</p>
 </div>
 <!-- Card 2 -->
 <div class="border-b md:border-b-0 md:border-r border-outline-variant p-6">
-<div class="mb-8 text-primary">
-<span class="material-symbols-outlined text-[32px]" data-icon="air">air</span>
-</div>
-<h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Clima y Atmósfera</h3>
+<h3 class="font-technical-label text-technical-label text-primary mb-4">Clima y Atmósfera</h3>
 <p class="font-caption text-caption text-on-surface-variant">Monitoreo cuenca Río Claro (1.600-4.600 msnm) y estudio de estabilidad atmosférica.</p>
 </div>
 <!-- Card 3 -->
 <div class="border-b lg:border-b-0 lg:border-r border-outline-variant p-6">
-<div class="mb-8 text-primary">
-<span class="material-symbols-outlined text-[32px]" data-icon="water_drop">water_drop</span>
-</div>
-<h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Balance Hidrológico</h3>
+<h3 class="font-technical-label text-technical-label text-primary mb-4">Balance Hidrológico</h3>
 <p class="font-caption text-caption text-on-surface-variant">Oferta hídrica ríos Claro y Otún. Análisis ecohidrológico de frailejones y cojines.</p>
 </div>
 <!-- Card 4 -->
 <a class="border-b xl:border-b-0 xl:border-r border-outline-variant p-6 hover:bg-surface-container transition-colors duration-200 group block" href="investigacion.html">
-<div class="mb-8 text-primary group-hover:text-primary-container transition-colors">
-<span class="material-symbols-outlined text-[32px]" data-icon="grass">grass</span>
-</div>
-<h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Ecosistemas y Vegetación</h3>
+<h3 class="font-technical-label text-technical-label text-primary mb-4">Ecosistemas y Vegetación</h3>
 <p class="font-caption text-caption text-on-surface-variant">Diversidad florística, vulnerabilidad (Nature Serve Index) y estudio de Espeletia hartwegiana.</p>
 </a>
 <!-- Card 5 -->
 <div class="p-6">
-<div class="mb-8 text-primary">
-<span class="material-symbols-outlined text-[32px]" data-icon="human">person</span>
-</div>
-<h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Impacto Antrópico</h3>
+<h3 class="font-technical-label text-technical-label text-primary mb-4">Impacto Antrópico</h3>
 <p class="font-caption text-caption text-on-surface-variant">Usos del suelo y valoración de servicios ecosistémicos como almacenamiento de carbono y agua.</p>
 </div>
 </div>
@@ -262,76 +103,68 @@
 <!-- Impact Section (Counters) -->
 <section class="py-32 px-margin max-w-container-max mx-auto" id="datos">
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter text-center">
-<div class="p-8 border border-outline-variant">
+<div class="p-8 border border-outline-variant rounded-2xl">
 <div class="font-data-display text-data-display text-primary mb-2">+20</div>
-<div class="font-technical-label text-technical-label uppercase text-on-surface-variant tracking-wider">años de historia</div>
+<div class="font-technical-label text-technical-label text-on-surface-variant">años de historia</div>
 </div>
-<div class="p-8 border border-outline-variant">
+<div class="p-8 border border-outline-variant rounded-2xl">
 <div class="font-data-display text-data-display text-primary mb-2">28</div>
-<div class="font-technical-label text-technical-label uppercase text-on-surface-variant tracking-wider">sensores HOBO</div>
+<div class="font-technical-label text-technical-label text-on-surface-variant">sensores HOBO</div>
 </div>
-<div class="p-8 border border-outline-variant">
+<div class="p-8 border border-outline-variant rounded-2xl">
 <div class="font-data-display text-data-display text-primary mb-2">80</div>
-<div class="font-technical-label text-technical-label uppercase text-on-surface-variant tracking-wider">parcelas de vegetación</div>
+<div class="font-technical-label text-technical-label text-on-surface-variant">parcelas de vegetación</div>
 </div>
-<div class="p-8 border border-outline-variant">
+<div class="p-8 border border-outline-variant rounded-2xl">
 <div class="font-data-display text-data-display text-primary mb-2">+7.000</div>
-<div class="font-technical-label text-technical-label uppercase text-on-surface-variant tracking-wider">fotos</div>
+<div class="font-technical-label text-technical-label text-on-surface-variant">fotos</div>
 </div>
 </div>
 </section>
 <!-- Investors & Allies Timeline -->
 </main>
 <!-- Footer -->
-<footer class="bg-surface-container-low border-t border-outline-variant">
-<div class="max-w-container-max mx-auto px-margin py-16">
+<footer class="bg-charcoal text-[#D9CFC2] font-body">
+<div class="max-w-container-max mx-auto px-6 md:px-margin py-16">
 <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12">
-<div class="md:col-span-4 flex flex-col gap-6">
-<span class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim tracking-tight">POLEKA KASUÉ</span>
-<p class="font-narrative-body text-narrative-body text-on-surface-variant max-w-xs italic">
+<div class="md:col-span-4 flex flex-col gap-4">
+<span class="font-display font-bold text-3xl tracking-tight text-white">POLEKA KASUÉ</span>
+<p class="max-w-xs leading-relaxed">
                 Investigación científica y monitoreo de ecosistemas de alta montaña.
             </p>
-<div class="flex gap-4">
-<a aria-label="Compartir" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
-<span class="material-symbols-outlined text-[20px]">share</span>
-</a>
-<a aria-label="Enviar correo a contacto@polekakasu.edu.co" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="mailto:contacto@polekakasu.edu.co">
-<span class="material-symbols-outlined text-[20px]">mail</span>
-</a>
-</div>
 </div>
 <div class="md:col-span-2 flex flex-col gap-4">
-<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Navegación</span>
+<span class="font-semibold text-ocre">Navegación</span>
 <nav class="flex flex-col gap-2">
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="historia.html">Historia</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="investigacion.html">Investigación</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="datos.html">Datos</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Aliados</a>
+<a class="hover:text-white transition-colors" href="historia.html">Historia</a>
+<a class="hover:text-white transition-colors" href="investigacion.html">Investigación</a>
+<a class="hover:text-white transition-colors" href="datos.html">Datos</a>
+<a class="hover:text-white transition-colors" href="#">Aliados</a>
 </nav>
 </div>
 <div class="md:col-span-3 flex flex-col gap-4">
-<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Recursos</span>
+<span class="font-semibold text-ocre">Recursos</span>
 <nav class="flex flex-col gap-2">
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="datos.html">Repositorio de Datos</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="publicaciones.html">Publicaciones</a>
-<a aria-disabled="true" class="text-on-surface-variant" href="#" tabindex="-1" title="Próximamente">Protocolos de Campo</a>
+<a class="hover:text-white transition-colors" href="datos.html">Repositorio de Datos</a>
+<a class="hover:text-white transition-colors" href="publicaciones.html">Publicaciones</a>
+<a aria-disabled="true" href="#" tabindex="-1" title="Próximamente">Protocolos de Campo</a>
 </nav>
 </div>
 <div class="md:col-span-3 flex flex-col gap-4">
-<span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Contacto</span>
-<p class="text-on-surface-variant">
+<span class="font-semibold text-ocre">Contacto</span>
+<p class="leading-relaxed">
                 Universidad EIA, Sede Palmas<br/>
                 Envigado, Antioquia<br/>
-<a class="underline" href="mailto:contacto@polekakasu.edu.co">contacto@polekakasu.edu.co</a>
+<a class="text-white underline underline-offset-4 decoration-ocre hover:decoration-white" href="mailto:contacto@polekakasu.edu.co">contacto@polekakasu.edu.co</a>
 </p>
 </div>
 </div>
-<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant">
-<span class="font-caption text-caption">© 2024 POLEKA KASUÉ. Universidad EIA.</span>
-<div class="flex gap-6 font-caption text-caption uppercase tracking-widest">
-<a class="hover:text-primary transition-colors" href="#">Legal</a>
-<a class="hover:text-primary transition-colors" href="#">Privacidad</a>
-<a class="hover:text-primary transition-colors" href="#">Cookies</a>
+<div class="pt-8 border-t border-white/15 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+<span>© 2024 POLEKA KASUÉ. Universidad EIA.</span>
+<div class="flex gap-6">
+<a class="hover:text-white transition-colors" href="#">Legal</a>
+<a class="hover:text-white transition-colors" href="#">Privacidad</a>
+<a class="hover:text-white transition-colors" href="#">Cookies</a>
 </div>
 </div>
 </div>

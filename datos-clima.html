@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Registros Climáticos - POLEKA KASUÉ</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="tailwind-config.js"></script>
+</head>
+<body class="bg-paper text-ink font-body min-h-screen flex flex-col antialiased pt-[72px]">
+<!-- TopNavBar -->
+<nav class="bg-paper/90 backdrop-blur-md fixed top-0 left-0 right-0 h-[72px] border-b border-rule z-50">
+<div class="flex justify-between items-center h-full w-full px-6 md:px-margin max-w-container-max mx-auto">
+<a href="index.html" class="flex flex-col leading-none hover:opacity-80 transition-opacity">
+<span class="font-display font-bold text-[22px] tracking-tight text-ink">POLEKA KASUÉ</span>
+<span class="font-body text-[13px] font-medium text-ink-muted mt-1">Universidad EIA</span>
+</a>
+<div class="hidden lg:flex items-center gap-1 font-body text-[15px] font-medium">
+<a class="px-4 py-2 rounded-full text-ink hover:bg-mist transition-colors duration-200" href="historia.html">Historia</a>
+<a class="px-4 py-2 rounded-full text-ink hover:bg-mist transition-colors duration-200" href="investigacion.html">Investigación</a>
+<a class="px-4 py-2 rounded-full bg-paramo-tint text-paramo-dark transition-colors duration-200" href="datos.html">Datos</a>
+<a class="px-4 py-2 rounded-full text-ink hover:bg-mist transition-colors duration-200" href="publicaciones.html">Publicaciones</a>
+<a class="px-4 py-2 rounded-full text-ink hover:bg-mist transition-colors duration-200" href="#">Aliados</a>
+</div>
+<a href="datos.html" class="hidden lg:inline-flex items-center bg-paramo text-white font-body text-[15px] font-semibold px-6 py-3 rounded-full hover:bg-paramo-dark transition-colors duration-200">Centro de datos</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación" class="lg:hidden flex items-center justify-center w-11 h-11 rounded-full text-ink hover:bg-mist" data-mobile-nav-toggle="" type="button">
+<svg aria-hidden="true" data-icon-open="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+<svg aria-hidden="true" class="hidden" data-icon-close="" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
+<div class="hidden lg:hidden border-t border-rule bg-paper" data-mobile-nav-panel="" id="mobile-menu">
+<nav class="flex flex-col max-w-container-max mx-auto px-6 md:px-margin py-2 font-body text-base font-medium">
+<a class="py-3 border-b border-rule text-ink hover:text-paramo transition-colors" href="historia.html">Historia</a>
+<a class="py-3 border-b border-rule text-ink hover:text-paramo transition-colors" href="investigacion.html">Investigación</a>
+<a class="py-3 border-b border-rule text-paramo font-semibold transition-colors" href="datos.html">Datos</a>
+<a class="py-3 border-b border-rule text-ink hover:text-paramo transition-colors" href="publicaciones.html">Publicaciones</a>
+<a class="py-3 text-ink hover:text-paramo transition-colors" href="#">Aliados</a>
+<a class="my-4 self-start bg-paramo text-white font-semibold px-6 py-3 rounded-full hover:bg-paramo-dark transition-colors" href="datos.html">Centro de datos</a>
+</nav>
+</div>
+</nav>
+<main class="flex-grow">
+<!-- Breadcrumb -->
+<div class="max-w-container-max mx-auto px-6 md:px-margin pt-10">
+<a class="inline-flex items-center gap-2 font-body text-sm font-semibold text-paramo bg-paramo-tint rounded-full px-4 py-2 hover:bg-paramo hover:text-white transition-colors" href="datos.html">← Centro de Datos</a>
+</div>
+<!-- Intro -->
+<section class="max-w-container-max mx-auto px-6 md:px-margin pt-8 pb-20 grid grid-cols-1 md:grid-cols-12 gap-gutter md:gap-12 items-center">
+<div class="md:col-span-5 aspect-[4/3] overflow-hidden rounded-3xl bg-charcoal">
+<img alt="Investigadores en campo instalando sensores climáticos" class="w-full h-full object-cover" data-placeholder="true" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6usaxBDc5d83_c5bSN-7d4dfJ2VkT-NfJyMg5J_IBCQnUYdGAUpmcBQWU6ZyVrkZobgsgFzQaseacbdxgT374acDJxIpcORyFPpkK7_7hie4C8wiyGCqj0n-p3V5XmsD8YQKCd3LYkYyH3YYSXhNB4loFhiNZ-L4mMcQH_TGm4fAVGn7gNRgLGGpTaqlUWT8S7HrwynatNl9voD5xJP3gSsLQ2U9BASfW70akPRS0hWZ9XYo4eGxZh273BjLAs1xPgV7OPWNVcj5Z"/>
+</div>
+<div class="md:col-span-7">
+<span class="inline-block bg-ocre-tint text-ocre-dark font-body text-sm font-semibold px-4 py-1.5 rounded-full mb-5">28 sensores · desde 2008</span>
+<h1 class="font-display font-bold text-5xl md:text-6xl tracking-tight text-ink leading-[1.05] mb-6">Registros Climáticos en el Páramo</h1>
+<p class="font-body text-lead text-ink-muted">Red de 28 sensores HOBO desplegados estratégicamente. Series temporales continuas recopiladas desde 2008, proporcionando 12 años de datos climáticos de alta resolución para investigación.</p>
+</div>
+</section>
+<!-- Trends -->
+<section class="max-w-container-max mx-auto px-6 md:px-margin pb-20">
+<div class="border-t border-rule pt-16">
+<h2 class="font-display font-bold text-4xl md:text-5xl tracking-tight text-ink mb-6">Tendencias de Temperatura por Altitud</h2>
+<p class="font-body text-lead text-ink-muted max-w-4xl">Comportamiento de la temperatura del aire a lo largo del gradiente altitudinal de la cuenca del Río Claro, entre los 1600 y los 4600 msnm.</p>
+<figure class="mt-10 bg-card rounded-3xl border border-rule p-5 md:p-8">
+<div class="flex flex-wrap items-start justify-between gap-3 mb-5">
+<figcaption class="font-display font-semibold text-xl md:text-2xl text-ink">Temperatura media anual por estación, 2008–2024</figcaption>
+<span class="bg-ocre-tint text-ocre-dark font-body text-sm font-semibold px-4 py-1.5 rounded-full">Datos ilustrativos — no son mediciones reales</span>
+</div>
+<div data-line-chart="" data-unit="°C" data-label="Temperatura media anual de tres estaciones a 1.600, 3.200 y 4.600 msnm entre 2008 y 2024 (datos ilustrativos)">
+<script type="application/json">{"x": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "series": [{"name": "Estación 1.600 msnm", "short": "1.600 m", "color": "#D9952B", "values": [18.5, 18.4, 19.2, 18.0, 18.6, 18.6, 18.5, 19.3, 19.1, 18.8, 18.6, 18.6, 18.9, 18.9, 18.7, 19.2, 19.4]}, {"name": "Estación 3.200 msnm", "short": "3.200 m", "color": "#2E7346", "values": [9.7, 9.5, 9.8, 9.4, 9.1, 9.7, 9.4, 9.9, 9.9, 9.5, 9.8, 9.5, 9.7, 9.6, 9.7, 10.2, 9.9]}, {"name": "Estación 4.600 msnm", "short": "4.600 m", "color": "#4A78D6", "values": [1.5, 1.6, 2.4, 1.4, 1.6, 2.0, 1.9, 2.4, 2.7, 2.1, 1.9, 2.1, 2.1, 2.1, 2.3, 2.4, 2.8]}]}</script>
+</div>
+<p class="mt-4 font-body text-sm text-ink-muted">Pasa el cursor (o usa las flechas del teclado) sobre la gráfica para ver el valor de cada año.</p>
+</figure>
+</div>
+</section>
+<!-- Download -->
+<section class="bg-mist rounded-[40px] mx-3 md:mx-6">
+<div class="max-w-container-max mx-auto px-6 md:px-margin py-16">
+<h2 class="font-display font-bold text-4xl md:text-5xl tracking-tight text-ink mb-6">Descarga de Datos y Código</h2>
+<p class="font-body text-lead text-ink-muted max-w-4xl">Los datos y el código usados para generar las figuras de esta página se publicarán en el repositorio institucional del observatorio. El enlace estará disponible próximamente.</p>
+</div>
+</section>
+<!-- About -->
+<section class="max-w-container-max mx-auto px-6 md:px-margin py-20">
+<h2 class="font-display font-bold text-4xl md:text-5xl tracking-tight text-ink mb-6">Acerca de los Datos Climáticos</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter md:gap-12">
+<div>
+<h3 class="font-display font-semibold text-2xl md:text-3xl text-ink mb-4">Red de Sensores</h3>
+<p class="font-body text-lead text-ink-muted">28 sensores HOBO distribuidos en la cuenca del Río Claro, desde los 1600 hasta los 4600 msnm, registrando de forma continua desde 2008.</p>
+</div>
+<div>
+<h3 class="font-display font-semibold text-2xl md:text-3xl text-ink mb-4">Instrumentación y Recolección</h3>
+<!-- TODO(equipo): describir variables medidas, frecuencia de registro y protocolo de mantenimiento. -->
+<p class="font-body text-lead text-ink-muted">Contenido en preparación.</p>
+</div>
+</div>
+</section>
+<!-- Citation -->
+<section class="max-w-container-max mx-auto px-6 md:px-margin pb-20">
+<div class="border-t border-rule pt-16">
+<h2 class="font-display font-bold text-4xl md:text-5xl tracking-tight text-ink mb-6">Cómo Citar</h2>
+<!-- TODO(equipo): confirmar la cita oficial y DOI del conjunto de datos. -->
+<p class="font-body text-lead text-ink-muted max-w-4xl">La cita sugerida para los datos y figuras de esta página se publicará junto con el conjunto de datos.</p>
+</div>
+</section>
+<!-- Contact -->
+<section class="max-w-container-max mx-auto px-6 md:px-margin pb-24">
+<h2 class="font-display font-bold text-4xl md:text-5xl tracking-tight text-ink mb-6">Contacto</h2>
+<p class="font-body text-lead text-ink-muted">Preguntas sobre estos datos: <a class="text-paramo underline underline-offset-4 hover:text-paramo-dark" href="mailto:contacto@polekakasu.edu.co">contacto@polekakasu.edu.co</a>.</p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-charcoal text-[#D9CFC2] font-body">
+<div class="max-w-container-max mx-auto px-6 md:px-margin py-16">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-12">
+<div class="md:col-span-4 flex flex-col gap-4">
+<span class="font-display font-bold text-3xl tracking-tight text-white">POLEKA KASUÉ</span>
+<p class="max-w-xs leading-relaxed">
+                Investigación científica y monitoreo de ecosistemas de alta montaña.
+            </p>
+</div>
+<div class="md:col-span-2 flex flex-col gap-4">
+<span class="font-semibold text-ocre">Navegación</span>
+<nav class="flex flex-col gap-2">
+<a class="hover:text-white transition-colors" href="historia.html">Historia</a>
+<a class="hover:text-white transition-colors" href="investigacion.html">Investigación</a>
+<a class="hover:text-white transition-colors" href="datos.html">Datos</a>
+<a class="hover:text-white transition-colors" href="#">Aliados</a>
+</nav>
+</div>
+<div class="md:col-span-3 flex flex-col gap-4">
+<span class="font-semibold text-ocre">Recursos</span>
+<nav class="flex flex-col gap-2">
+<a class="hover:text-white transition-colors" href="datos.html">Repositorio de Datos</a>
+<a class="hover:text-white transition-colors" href="publicaciones.html">Publicaciones</a>
+<a aria-disabled="true" href="#" tabindex="-1" title="Próximamente">Protocolos de Campo</a>
+</nav>
+</div>
+<div class="md:col-span-3 flex flex-col gap-4">
+<span class="font-semibold text-ocre">Contacto</span>
+<p class="leading-relaxed">
+                Universidad EIA, Sede Palmas<br/>
+                Envigado, Antioquia<br/>
+<a class="text-white underline underline-offset-4 decoration-ocre hover:decoration-white" href="mailto:contacto@polekakasu.edu.co">contacto@polekakasu.edu.co</a>
+</p>
+</div>
+</div>
+<div class="pt-8 border-t border-white/15 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+<span>© 2024 POLEKA KASUÉ. Universidad EIA.</span>
+<div class="flex gap-6">
+<a class="hover:text-white transition-colors" href="#">Legal</a>
+<a class="hover:text-white transition-colors" href="#">Privacidad</a>
+<a class="hover:text-white transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="scroll-animations.js"></script>
+<script src="line-chart.js"></script>
+<script src="mobile-nav.js"></script>
+<!-- impeccable-live-start -->
+<script src="http://localhost:8400/live.js?token=045cbd63-9e51-49ea-a236-1cc1a366b495"></script>
+<!-- impeccable-live-end -->
+</body></html>

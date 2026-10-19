@@ -28,7 +28,7 @@
     input:focus-visible,
     select:focus-visible,
     [tabindex]:focus-visible {
-      outline: 2px solid #001827;
+      outline: 2px solid #3E6B50;
       outline-offset: 2px;
       border-radius: 2px;
     }
