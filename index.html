@@ -7,7 +7,6 @@
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Newsreader:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
           darkMode: "class",
@@ -169,14 +168,27 @@
 <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="publicaciones.html">Publicaciones</a>
 <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="#">Aliados</a>
 </div>
-<div class="font-technical-label text-technical-label uppercase tracking-wider text-primary dark:text-primary-fixed-dim">
+<div class="hidden md:block font-technical-label text-technical-label uppercase tracking-wider text-primary dark:text-primary-fixed-dim">
                 Universidad EIA
             </div>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación" class="md:hidden flex items-center justify-center w-10 h-10 text-primary dark:text-primary-fixed-dim" data-mobile-nav-toggle="" type="button">
+<span class="material-symbols-outlined" data-icon-open="">menu</span>
+<span class="material-symbols-outlined hidden" data-icon-close="">close</span>
+</button>
+</div>
+<div class="hidden md:hidden border-t border-outline-variant bg-surface/98 dark:bg-on-surface/98 backdrop-blur-md" data-mobile-nav-panel="" id="mobile-menu">
+<nav class="flex flex-col max-w-container-max mx-auto px-margin py-2 font-technical-label text-technical-label uppercase tracking-wider">
+<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="historia.html">Historia</a>
+<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="investigacion.html">Investigación</a>
+<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="datos.html">Datos</a>
+<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="publicaciones.html">Publicaciones</a>
+<a class="py-3 text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Aliados</a>
+</nav>
 </div>
 </nav>
 <main class="flex-grow">
 <!-- Hero Section -->
-<section class="relative h-[819px] min-h-[600px] w-full bg-cover bg-center flex items-center justify-center px-margin" data-alt="A breathtaking, high-altitude panoramic view of a snow-capped mountain peak in the Tropical Andes. The scene is illuminated by crisp, clear morning light, creating sharp contrasts between the brilliant white snow and the deep, dark rocky crags. The sky is a gradient of stark, high-altitude blues. The overall aesthetic is minimalist, awe-inspiring, and slightly stoic, fitting a scientific observatory theme. No human elements are visible, emphasizing the untouched, essential nature of the high mountain environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBrviTRB9AlMJ3LxsjcVhbLeZ3k5K7C0R0FGk45Tj8GZrXzJMFbv458iWjCzU3VgAqNqKealfJkeBYIvHyPhF-R8TNKnlWBsfxDEXDesk_QP_URejbAq8gj8j3FxxBiW7J7PMzKbVGgQTt4_wS-rFJC0d7saJqaOJV0ZdvR9SraibJHqH75bE9Wza4g3g46DcWdnc5Bit4dop3th2xnznlcE-ymaZ-dRP1qM5XuZQiTiFg-1yBp1DgCseqH5OXv8i4gFupxGgW5XEKI');">
+<section aria-label="Vista panorámica de alta montaña en los Andes Tropicales, un pico nevado bajo cielo despejado, evocando el entorno de estudio del observatorio" class="relative h-[819px] min-h-[600px] w-full bg-cover bg-center flex items-center justify-center px-margin" role="img" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBrviTRB9AlMJ3LxsjcVhbLeZ3k5K7C0R0FGk45Tj8GZrXzJMFbv458iWjCzU3VgAqNqKealfJkeBYIvHyPhF-R8TNKnlWBsfxDEXDesk_QP_URejbAq8gj8j3FxxBiW7J7PMzKbVGgQTt4_wS-rFJC0d7saJqaOJV0ZdvR9SraibJHqH75bE9Wza4g3g46DcWdnc5Bit4dop3th2xnznlcE-ymaZ-dRP1qM5XuZQiTiFg-1yBp1DgCseqH5OXv8i4gFupxGgW5XEKI');">
 <div class="absolute inset-0 bg-primary/40 backdrop-blur-[2px]"></div>
 <div class="relative z-10 max-w-2xl mx-auto text-center flex flex-col items-center">
 <h1 class="font-h1 text-h1 text-on-primary mb-12 drop-shadow-sm">POLEKA KASUÉ - Observatorio de Alta Montaña</h1>
@@ -206,40 +218,40 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-0 border border-outline-variant">
 <!-- Card 1 -->
-<div class="border-b md:border-b-0 md:border-r border-outline-variant p-6 hover:bg-surface-container transition-colors duration-200 cursor-pointer group">
-<div class="mb-8 text-primary group-hover:text-primary-container transition-colors">
+<div class="border-b md:border-b-0 md:border-r border-outline-variant p-6">
+<div class="mb-8 text-primary">
 <span class="material-symbols-outlined text-[32px]" data-icon="thermometer">thermometer</span>
 </div>
 <h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Cambio Climático</h3>
 <p class="font-caption text-caption text-on-surface-variant">Análisis de glaciaciones (morrenas) de hace 20k-30k años y modelamiento de escenarios futuros.</p>
 </div>
 <!-- Card 2 -->
-<div class="border-b md:border-b-0 md:border-r border-outline-variant p-6 hover:bg-surface-container transition-colors duration-200 cursor-pointer group">
-<div class="mb-8 text-primary group-hover:text-primary-container transition-colors">
+<div class="border-b md:border-b-0 md:border-r border-outline-variant p-6">
+<div class="mb-8 text-primary">
 <span class="material-symbols-outlined text-[32px]" data-icon="air">air</span>
 </div>
 <h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Clima y Atmósfera</h3>
 <p class="font-caption text-caption text-on-surface-variant">Monitoreo cuenca Río Claro (1.600-4.600 msnm) y estudio de estabilidad atmosférica.</p>
 </div>
 <!-- Card 3 -->
-<div class="border-b lg:border-b-0 lg:border-r border-outline-variant p-6 hover:bg-surface-container transition-colors duration-200 cursor-pointer group">
-<div class="mb-8 text-primary group-hover:text-primary-container transition-colors">
+<div class="border-b lg:border-b-0 lg:border-r border-outline-variant p-6">
+<div class="mb-8 text-primary">
 <span class="material-symbols-outlined text-[32px]" data-icon="water_drop">water_drop</span>
 </div>
 <h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Balance Hidrológico</h3>
 <p class="font-caption text-caption text-on-surface-variant">Oferta hídrica ríos Claro y Otún. Análisis ecohidrológico de frailejones y cojines.</p>
 </div>
 <!-- Card 4 -->
-<div class="border-b xl:border-b-0 xl:border-r border-outline-variant p-6 hover:bg-surface-container transition-colors duration-200 cursor-pointer group">
+<a class="border-b xl:border-b-0 xl:border-r border-outline-variant p-6 hover:bg-surface-container transition-colors duration-200 group block" href="investigacion.html">
 <div class="mb-8 text-primary group-hover:text-primary-container transition-colors">
 <span class="material-symbols-outlined text-[32px]" data-icon="grass">grass</span>
 </div>
 <h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Ecosistemas y Vegetación</h3>
 <p class="font-caption text-caption text-on-surface-variant">Diversidad florística, vulnerabilidad (Nature Serve Index) y estudio de Espeletia hartwegiana.</p>
-</div>
+</a>
 <!-- Card 5 -->
-<div class="p-6 hover:bg-surface-container transition-colors duration-200 cursor-pointer group">
-<div class="mb-8 text-primary group-hover:text-primary-container transition-colors">
+<div class="p-6">
+<div class="mb-8 text-primary">
 <span class="material-symbols-outlined text-[32px]" data-icon="human">person</span>
 </div>
 <h3 class="font-technical-label text-technical-label uppercase text-primary mb-4 tracking-wider">Impacto Antrópico</h3>
@@ -280,10 +292,10 @@
                 Investigación científica y monitoreo de ecosistemas de alta montaña.
             </p>
 <div class="flex gap-4">
-<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<a aria-label="Compartir" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
 <span class="material-symbols-outlined text-[20px]">share</span>
 </a>
-<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<a aria-label="Enviar correo a contacto@polekakasu.edu.co" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="mailto:contacto@polekakasu.edu.co">
 <span class="material-symbols-outlined text-[20px]">mail</span>
 </a>
 </div>
@@ -300,9 +312,9 @@
 <div class="md:col-span-3 flex flex-col gap-4">
 <span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Recursos</span>
 <nav class="flex flex-col gap-2">
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Repositorio de Datos</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Publicaciones</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Protocolos de Campo</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="datos.html">Repositorio de Datos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="publicaciones.html">Publicaciones</a>
+<a aria-disabled="true" class="text-on-surface-variant" href="#" tabindex="-1" title="Próximamente">Protocolos de Campo</a>
 </nav>
 </div>
 <div class="md:col-span-3 flex flex-col gap-4">
@@ -325,4 +337,8 @@
 </div>
 </footer>
 <script src="scroll-animations.js"></script>
+<script src="mobile-nav.js"></script>
+<!-- impeccable-live-start -->
+<script src="http://localhost:8400/live.js?token=045cbd63-9e51-49ea-a236-1cc1a366b495"></script>
+<!-- impeccable-live-end -->
 </body></html>

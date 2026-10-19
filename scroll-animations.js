@@ -23,6 +23,19 @@
     .sa-visible.sa-right {
       transform: translateX(0);
     }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 2px solid #001827;
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+    [aria-disabled="true"] {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
   `;
   document.head.appendChild(style);
 

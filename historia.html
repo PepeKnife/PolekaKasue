@@ -7,7 +7,6 @@
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -116,16 +115,29 @@
 <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="publicaciones.html">Publicaciones</a>
 <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 ease-in-out" href="#">Aliados</a>
 </div>
-<div class="font-technical-label text-technical-label uppercase tracking-wider text-primary dark:text-primary-fixed-dim">
+<div class="hidden md:block font-technical-label text-technical-label uppercase tracking-wider text-primary dark:text-primary-fixed-dim">
                 Universidad EIA
             </div>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación" class="md:hidden flex items-center justify-center w-10 h-10 text-primary dark:text-primary-fixed-dim" data-mobile-nav-toggle="" type="button">
+<span class="material-symbols-outlined" data-icon-open="">menu</span>
+<span class="material-symbols-outlined hidden" data-icon-close="">close</span>
+</button>
+</div>
+<div class="hidden md:hidden border-t border-outline-variant bg-surface/98 dark:bg-on-surface/98 backdrop-blur-md" data-mobile-nav-panel="" id="mobile-menu">
+<nav class="flex flex-col max-w-container-max mx-auto px-margin py-2 font-technical-label text-technical-label uppercase tracking-wider">
+<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="historia.html">Historia</a>
+<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="investigacion.html">Investigación</a>
+<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="datos.html">Datos</a>
+<a class="py-3 border-b border-outline-variant text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="publicaciones.html">Publicaciones</a>
+<a class="py-3 text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Aliados</a>
+</nav>
 </div>
 </nav>
 <main class="w-full">
 <!-- Hero Section -->
 <section class="relative w-full min-h-[716px] flex items-center justify-center border-b border-outline-variant bg-surface-container-low">
 <div class="absolute inset-0 w-full h-full">
-<img alt="Mountain landscape" class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="A breathtaking, high-resolution photograph of the majestic PNN Los Nevados mountain range in Colombia. The scene captures the stark, dramatic peaks of the paramo ecosystem under a clear, crisp sky. The lighting is pristine and high-contrast, emphasizing the rugged textures of the rock and scattered alpine flora. The color palette features deep earth tones, cool glacial blues, and stark whites, perfectly aligning with the scientific-minimalist aesthetic. The composition conveys a sense of profound isolation and monumental scale, evoking a feeling of quiet reverence for the extreme high-altitude environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsjKInf6OBrgSKEGZWCFfRiYLGs3Z5Xk3Ts6uz1SSZ9hrxDZnNG6lpHkX960dwtIn18bSPbkBup2lNJyvIFV-lW7u9YyX-5ovZCYxmr_qBBmpr7W-ZazUkS7ItjuMBT82OwjKgyVsZgGbQLOzirmO4Vg39mDMSR9nGblYdbKqvgC_K8-InCMKx7eqG1MESogzpFeUCkUGSmMbF7Za5uGvCvBftlotOsj4U2IBc4E8ksh-XxCZpRuZIr0dssQLmXg0Z5nNHgqFuUiDg"/>
+<img alt="Cordillera del PNN Los Nevados, Colombia: picos de páramo bajo un cielo despejado, con tonos de tierra, azules glaciares y blancos, evocando aislamiento y escala monumental" class="w-full h-full object-cover opacity-80 mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsjKInf6OBrgSKEGZWCFfRiYLGs3Z5Xk3Ts6uz1SSZ9hrxDZnNG6lpHkX960dwtIn18bSPbkBup2lNJyvIFV-lW7u9YyX-5ovZCYxmr_qBBmpr7W-ZazUkS7ItjuMBT82OwjKgyVsZgGbQLOzirmO4Vg39mDMSR9nGblYdbKqvgC_K8-InCMKx7eqG1MESogzpFeUCkUGSmMbF7Za5uGvCvBftlotOsj4U2IBc4E8ksh-XxCZpRuZIr0dssQLmXg0Z5nNHgqFuUiDg"/>
 </div>
 <div class="relative z-10 max-w-container-max mx-auto px-margin text-center">
 <div class="inline-block bg-secondary-container px-3 py-1 mb-6 border border-outline-variant text-on-secondary-container font-technical-label uppercase tracking-widest">
@@ -194,6 +206,17 @@
 <p class="font-narrative-body text-narrative-body text-on-surface">Despliegue de la red de sensores de precisión HOBO, marcando el inicio de 12 años continuos de registros climáticos automatizados y rigurosos en el gradiente altitudinal.</p>
 </div>
 </div>
+<!-- Actualidad -->
+<div class="relative pl-20">
+<div class="absolute left-[-2px] w-12 h-12 bg-surface border border-outline-variant rounded-full flex items-center justify-center text-primary z-10">
+<span class="material-symbols-outlined text-[20px]">update</span>
+</div>
+<div class="border border-outline-variant p-8 bg-surface hover:bg-surface-container-low transition-colors duration-300">
+<div class="font-data-display text-data-display text-primary mb-2">Actualidad</div>
+<h3 class="font-technical-label text-technical-label uppercase text-on-surface-variant mb-4 tracking-wider">Legado Continuo</h3>
+<p class="font-narrative-body text-narrative-body text-on-surface">La red de sensores desplegada en 2008 sigue operando de forma ininterrumpida hasta hoy, bajo la dirección de Enrique Ángel y María Elena Gutiérrez, sumando un archivo visual de más de 7,000 fotografías y datos climáticos continuos.</p>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -260,7 +283,7 @@
 </div>
 </div>
 <div class="relative h-[500px] border border-outline-variant bg-surface p-4">
-<img alt="Scientific fieldbook and tools" class="w-full h-full object-cover grayscale opacity-80 hover:grayscale-0 transition-all duration-700" data-alt="A meticulously arranged flat lay of scientific field equipment resting on a weathered wooden table in a well-lit laboratory. The composition includes an open, antique-style field journal with precise hand-drawn graphs, vintage brass measuring calipers, modern digital environmental sensors with minimal displays, and carefully cataloged dried botanical specimens with neat typographic labels. The lighting is bright, diffuse, and objective, creating a minimalist, clinical yet historically rich aesthetic. The color palette revolves around crisp whites, warm parchment tones, stone grays, and precise technical blacks, perfectly embodying the scientific-humanist design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnAY7y3i-t9LdAFDwEjWub1UtmSfnn7PXH70NLOxTsyiN0AOgW-mn3U_e-wKEt51TfirfWUyl8dWV-AhqgDVgRwWFr6jdktEH0O3mJaQrTayPLMP1zObfjjczvLGx3q-30y8JTZR95_xQoPW6T6j9tcRuUESW0Nhsi6SwmVeqVNRqVFh3he_98lbYYLD619iEADbQA2svBsBsQH8FuQpRE-q20aLvQzCNwspoIBk7tVN3p4zSZo1wTeBqKV0ee4zJotnzBahCLyuJ5"/>
+<img alt="Cuaderno de campo científico y equipo de medición: bitácora con gráficos dibujados a mano, calibradores de bronce y sensores digitales sobre una mesa de madera" class="w-full h-full object-cover grayscale opacity-80 hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnAY7y3i-t9LdAFDwEjWub1UtmSfnn7PXH70NLOxTsyiN0AOgW-mn3U_e-wKEt51TfirfWUyl8dWV-AhqgDVgRwWFr6jdktEH0O3mJaQrTayPLMP1zObfjjczvLGx3q-30y8JTZR95_xQoPW6T6j9tcRuUESW0Nhsi6SwmVeqVNRqVFh3he_98lbYYLD619iEADbQA2svBsBsQH8FuQpRE-q20aLvQzCNwspoIBk7tVN3p4zSZo1wTeBqKV0ee4zJotnzBahCLyuJ5"/>
 <div class="absolute bottom-8 left-8 right-8 bg-surface/90 border border-outline p-4 backdrop-blur-sm">
 <div class="font-technical-label text-technical-label uppercase tracking-widest text-primary mb-1">Registro Continuo</div>
 <div class="w-full h-px bg-outline-variant my-2"></div>
@@ -283,10 +306,10 @@
                 Investigación científica y monitoreo de ecosistemas de alta montaña.
             </p>
 <div class="flex gap-4">
-<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<a aria-label="Compartir" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
 <span class="material-symbols-outlined text-[20px]">share</span>
 </a>
-<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+<a aria-label="Enviar correo a contacto@polekakasu.edu.co" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="mailto:contacto@polekakasu.edu.co">
 <span class="material-symbols-outlined text-[20px]">mail</span>
 </a>
 </div>
@@ -294,7 +317,7 @@
 <div class="md:col-span-2 flex flex-col gap-4">
 <span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Navegación</span>
 <nav class="flex flex-col gap-2">
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="historia.html">Historia</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-bold" href="historia.html">Historia</a>
 <a class="text-on-surface-variant hover:text-primary transition-colors" href="investigacion.html">Investigación</a>
 <a class="text-on-surface-variant hover:text-primary transition-colors" href="datos.html">Datos</a>
 <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Aliados</a>
@@ -303,9 +326,9 @@
 <div class="md:col-span-3 flex flex-col gap-4">
 <span class="font-technical-label text-technical-label text-on-surface uppercase tracking-wider">Recursos</span>
 <nav class="flex flex-col gap-2">
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Repositorio de Datos</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Publicaciones</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Protocolos de Campo</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="datos.html">Repositorio de Datos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="publicaciones.html">Publicaciones</a>
+<a aria-disabled="true" class="text-on-surface-variant" href="#" tabindex="-1" title="Próximamente">Protocolos de Campo</a>
 </nav>
 </div>
 <div class="md:col-span-3 flex flex-col gap-4">
@@ -328,4 +351,8 @@
 </div>
 </footer>
 <script src="scroll-animations.js"></script>
+<script src="mobile-nav.js"></script>
+<!-- impeccable-live-start -->
+<script src="http://localhost:8400/live.js?token=045cbd63-9e51-49ea-a236-1cc1a366b495"></script>
+<!-- impeccable-live-end -->
 </body></html>
